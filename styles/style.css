@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=IM+Fell+English:ital@0;1&display=swap');
+
+:root {
+  /* Light Mode Palette */
+  --primary-color: #0047AB;
+  --secondary-color: #E6E8EE;
+  --accent1-color: #7FA6EE;
+  --accent2-color: #C9A24E;
+  --bg-color: #F2F3EE;
+  --text-color: #0B1222;
+
+  /* Spine Dimensions */
+  --spine-width: 220px;
+
+  /* Fonts */
+  --heading-font: 'IM Fell English', serif;
+  --paragraph-font: 'Alegreya', serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--paragraph-font);
+  line-height: 1.6;
+}
+
+/* --- Fixed Left Spine --- */
+.spine {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--spine-width);
+  height: 70vh;
+  background-color: #0B1D3F;
+  background-image: url('../images/spine-sky.svg');
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.spine-tower {
+  width: auto;
+  height: 82%;
+  max-width: 85%;
+  display: block;
+}
+
+/* --- Main Content Container (Offset by Spine Width) --- */
+.page-wrapper {
+  margin-left: var(--spine-width);
+  max-width: 960px;
+  padding: 1.5rem 3.5rem;
+}
+
+/* --- Header & Navigation --- */
+header {
+  margin-bottom: 1.75rem;
+}
+
+.main-nav {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  border-bottom: 2px solid var(--primary-color);
+  margin-bottom: 1.75rem;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 0.95rem;
+  padding: 0.45rem 1.25rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.main-nav a:hover {
+  background-color: var(--secondary-color);
+}
+
+.main-nav a.active {
+  background-color: var(--primary-color);
+  color: #FFFFFF;
+}
+
+.site-banner h1 {
+  font-family: var(--heading-font);
+  font-size: 2.75rem;
+  font-weight: normal;
+  line-height: 1.1;
+  color: var(--text-color);
+  margin-bottom: 0.25rem;
+}
+
+.site-banner .tagline {
+  font-style: italic;
+  font-size: 1.05rem;
+  color: #5C6270;
+}
+
+/* --- Intro Box ("What is the Scrap Codex?") --- */
+.intro-box {
+  background-color: var(--secondary-color);
+  border: 1px solid #D2D8E6;
+  padding: 1.35rem 1.65rem;
+  margin-bottom: 2rem;
+}
+
+.intro-box h2 {
+  font-family: var(--heading-font);
+  font-size: 1.35rem;
+  font-weight: normal;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.intro-box p {
+  font-size: 1rem;
+  color: var(--text-color);
+}
+/* --- Two-Column Content Grid --- */
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* --- Post Cards Feed --- */
+.posts-column {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.post-card {
+  background-color: #FFFFFF;
+  border: 1px solid #D5D8DF;
+  border-top-width: 3px;
+  padding: 1.35rem;
+}
+
+.post-card.post-blue {
+  border-top-color: var(--primary-color);
+}
+
+.post-card.post-gold {
+  border-top-color: var(--accent2-color);
+}
+
+.post-image {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.post-number {
+  display: block;
+  font-family: var(--heading-font);
+  font-size: 1.2rem;
+  font-weight: bold;
+  line-height: 1;
+  margin-bottom: 0.45rem;
+}
+
+.post-blue .post-number {
+  color: var(--primary-color);
+}
+
+.post-gold .post-number {
+  color: var(--accent2-color);
+}
+
+.post-title {
+  font-family: var(--heading-font);
+  font-size: 1.35rem;
+  font-weight: normal;
+  line-height: 1.25;
+  color: var(--text-color);
+  margin-bottom: 0.3rem;
+}
+
+.post-date {
+  font-style: italic;
+  font-size: 0.85rem;
+  color: #6B7280;
+  margin-bottom: 0.75rem;
+}
+
+.post-summary {
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: var(--text-color);
+  margin-bottom: 0.85rem;
+}
+
+.read-on {
+  display: inline-block;
+  color: var(--primary-color);
+  font-size: 0.95rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.read-on:hover {
+  color: var(--accent2-color);
+}
+
+/* --- About the Keeper Sidebar Card --- */
+.keeper-card {
+  border: 1px solid #8A93A6;
+  padding: 0.35rem;
+  background-color: var(--bg-color);
+}
+
+.keeper-inner {
+  border: 1px solid #8A93A6;
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+}
+
+.keeper-avatar {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 1rem auto;
+}
+
+.keeper-inner h2 {
+  font-family: var(--heading-font);
+  font-size: 1.35rem;
+  font-weight: normal;
+  color: var(--text-color);
+  margin-bottom: 0.75rem;
+}
+
+.keeper-inner p {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--text-color);
+}
+
+/* --- Footer --- */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #D5D8DF;
+  padding-top: 1rem;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+.footer-title {
+  color: var(--text-color);
+}
+
+.footer-tagline {
+  font-style: italic;
+  color: var(--accent2-color);
+}
