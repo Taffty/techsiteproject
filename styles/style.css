@@ -1,7 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=IM+Fell+English:ital@0;1&display=swap');
 
 :root {
-  /* Light Mode Palette */
   --primary-color: #0047AB;
   --secondary-color: #E6E8EE;
   --accent1-color: #7FA6EE;
@@ -9,10 +8,8 @@
   --bg-color: #F2F3EE;
   --text-color: #0B1222;
 
-  /* Spine Dimensions */
   --spine-width: 220px;
 
-  /* Fonts */
   --heading-font: 'IM Fell English', serif;
   --paragraph-font: 'Alegreya', serif;
 }
@@ -30,7 +27,6 @@ body {
   line-height: 1.6;
 }
 
-/* --- Fixed Left Spine --- */
 .spine {
   position: fixed;
   top: 0;
@@ -56,14 +52,12 @@ body {
   display: block;
 }
 
-/* --- Main Content Container (Offset by Spine Width) --- */
 .page-wrapper {
   margin-left: var(--spine-width);
   max-width: 960px;
   padding: 1.5rem 3.5rem;
 }
 
-/* --- Header & Navigation --- */
 header {
   margin-bottom: 1.75rem;
 }
@@ -108,7 +102,6 @@ header {
   color: #5C6270;
 }
 
-/* --- Intro Box ("What is the Scrap Codex?") --- */
 .intro-box {
   background-color: var(--secondary-color);
   border: 1px solid #D2D8E6;
@@ -128,7 +121,7 @@ header {
   font-size: 1rem;
   color: var(--text-color);
 }
-/* --- Two-Column Content Grid --- */
+
 .content-grid {
   display: grid;
   grid-template-columns: 2fr 1fr;
@@ -136,7 +129,6 @@ header {
   align-items: start;
 }
 
-/* --- Post Cards Feed --- */
 .posts-column {
   display: flex;
   flex-direction: column;
@@ -218,7 +210,6 @@ header {
   color: var(--accent2-color);
 }
 
-/* --- About the Keeper Sidebar Card --- */
 .keeper-card {
   border: 1px solid #8A93A6;
   padding: 0.35rem;
@@ -253,7 +244,6 @@ header {
   color: var(--text-color);
 }
 
-/* --- Footer --- */
 footer {
   display: flex;
   justify-content: space-between;
