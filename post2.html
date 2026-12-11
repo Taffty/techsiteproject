@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turning a $30 Dorm-Room OptiPlex Into a Home Server | Scrap Codex</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+  <aside class="spine">
+    <img src="images/spine-tower.svg" alt="Scrap Codex Tower" class="spine-tower">
+  </aside>
+
+  <div class="page-wrapper">
+    <header>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="writings.html" class="active">Writings</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+
+      <div class="site-banner">
+        <h1>Scrap Codex</h1>
+        <p class="tagline">Lead into gold</p>
+      </div>
+    </header>
+
+    <main>
+      <p>
+        <a href="index.html" class="read-on">
+          &larr; Back to all posts
+        </a>
+      </p>
+
+      <article class="post-card post-blue">
+        <span class="post-number">2</span>
+
+        <h2 class="post-title">
+          Turning a $30 Dorm-Room OptiPlex Into a Home Server
+        </h2>
+
+        <p class="post-date">
+          December 8, 2026 &middot; 8 minute read
+        </p>
+
+        <img
+          src="images/post-content_01.jpeg"
+          alt="Dell OptiPlex 780 desktop tower on a dorm desk"
+          class="post-image"
+        >
+
+        <p class="post-summary">
+          Don't throw away that dusty dorm-room desktop. This decade-old Dell
+          OptiPlex found a second life as a dedicated, low-power home server.
+        </p>
+
+        <h3 class="post-title">
+          Start with what the hardware can do
+        </h3>
+
+        <p>
+          The OptiPlex 780 is not fast by modern desktop standards, but it is
+          more than capable of handling file storage, backups, and a small
+          media library. Its real advantage is price: used business desktops
+          are easy to find, inexpensive to replace, and usually built to run
+          for years.
+        </p>
+
+        <p>
+          Before installing anything, clean out the dust, check the fan, and
+          make sure the hard drive is healthy. A small SSD for the operating
+          system can make the machine feel much more responsive, while a larger
+          drive can hold the files you actually want to serve.
+        </p>
+
+        <h3 class="post-title">
+          A simple first setup
+        </h3>
+
+        <p>
+          Install a lightweight Linux distribution, give the machine a
+          predictable name on your network, and create a separate user for
+          shared files. Keep the first version simple and reliable. Extra
+          services are easier to add after the basic server is working.
+        </p>
+
+        <pre><code># Update the system before installing services
+sudo apt update && sudo apt upgrade
+
+# Create a shared folder for your home network
+sudo mkdir -p /srv/shared
+sudo chmod 775 /srv/shared</code></pre>
+
+        <h3 class="post-title">
+          What this old PC is good for
+        </h3>
+
+        <p>
+          A small home server can hold class notes, act as a backup
+          destination, run a private media server, or host a dashboard for
+          other projects. It will not replace a modern workstation, but it can
+          quietly handle useful background jobs while costing far less than a
+          new server build.
+        </p>
+
+        <section class="intro-box">
+          <h2>Keeper's tip</h2>
+
+          <p>
+            Start with one service and monitor temperatures, storage, and
+            backups for a week. The best home server is the one you understand
+            well enough to repair when something goes wrong.
+          </p>
+        </section>
+
+        <p>
+          The point is not to pretend an old OptiPlex is new. The point is to
+          give useful hardware a job that matches its strengths. With a little
+          patience, that $30 desktop can become the most dependable machine in
+          the room.
+        </p>
+      </article>
+
+      <nav class="main-nav" aria-label="Post navigation">
+        <a href="post-1.html">
+          &larr; Previous post: Reviving an iPod Classic
+        </a>
+
+        <a href="index.html">
+          Back to all posts
+        </a>
+      </nav>
+    </main>
+
+    <footer>
+      <span class="footer-title">Scrap Codex</span>
+      <span class="footer-tagline">Lead into gold</span>
+    </footer>
+  </div>
+</body>
+</html>
